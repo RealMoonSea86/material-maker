@@ -123,3 +123,4 @@ The preview renders through the built-in shader; custom shader injection is not 
 Material Maker is an open-source project by Rodolphe Suescun, with community contributions. Node names, presets, and export behavior described here reflect the current Windows release and may differ in older or development builds.
 
 <!-- m:172605acea -->
+
